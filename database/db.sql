@@ -1,0 +1,7 @@
+CREATE DATABASE taskdb
+CREATE TABLE tasks (
+    id SERIAL PRIMARY KEY,
+    title VARCHAR(100) UNIQUE NOT NULL,
+    description VARCHAR(255) ,
+    completed BOOLEAN DEFAULT FALSE
+);
